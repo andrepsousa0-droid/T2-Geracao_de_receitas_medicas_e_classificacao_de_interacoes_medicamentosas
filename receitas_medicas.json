@@ -1,282 +1,1402 @@
 [
     {
-        "ID": 485517741,
-        "nome": "Joana Jesus",
-        "medicamentos_receitados": [
-            "Dicloralfenazona",
-            "Insulinas",
-            "Corticosteróides"
-        ],
-        "interacoes_detetadas": [
-            "Dicloralfenazona cruzado com Insulinas -> Efeito 2: Potencialmente grave",
-            "Dicloralfenazona cruzado com Corticosteróides -> Efeito 5: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal",
-            "Insulinas cruzado com Corticosteróides -> Efeito 3: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal"
-        ]
-    },
-    {
-        "ID": 210269060,
-        "nome": "Miguel Costa",
-        "medicamentos_receitados": [
-            "Esteróides Anabólicos",
-            "Digoxina",
-            "Glutetimida"
-        ],
-        "interacoes_detetadas": [
-            "Esteróides Anabólicos cruzado com Digoxina -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Esteróides Anabólicos cruzado com Glutetimida -> Efeito 1: Sem significado clínico",
-            "Digoxina cruzado com Glutetimida -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical"
-        ]
-    },
-    {
-        "ID": 923536824,
-        "nome": "Ana Teixeira",
-        "medicamentos_receitados": [
-            "Furosemida",
-            "Fenitoína",
-            "Tetraciclinas"
-        ],
-        "interacoes_detetadas": [
-            "Furosemida cruzado com Fenitoína -> Efeito 2: Potencialmente grave",
-            "Furosemida cruzado com Tetraciclinas -> Efeito 3: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal",
-            "Fenitoína cruzado com Tetraciclinas -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical"
-        ]
-    },
-    {
-        "ID": 840124885,
-        "nome": "Marta Ribeiro",
-        "medicamentos_receitados": [
-            "Anti-histamínicos",
-            "Metildopa",
-            "Griseofulvina"
-        ],
-        "interacoes_detetadas": [
-            "Anti-histamínicos cruzado com Metildopa -> Efeito 4: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Anti-histamínicos cruzado com Griseofulvina -> Efeito 2: Potencialmente grave",
-            "Metildopa cruzado com Griseofulvina -> Efeito 1: Sem significado clínico"
-        ]
-    },
-    {
-        "ID": 918998242,
-        "nome": "Diogo Rodrigues",
-        "medicamentos_receitados": [
-            "Ácido Acetilsalicílico",
-            "Digoxina",
-            "Clofibrato"
-        ],
-        "interacoes_detetadas": [
-            "Ácido Acetilsalicílico cruzado com Digoxina -> Efeito 1: Sem significado clínico",
-            "Ácido Acetilsalicílico cruzado com Clofibrato -> Efeito 1: Sem significado clínico",
-            "Digoxina cruzado com Clofibrato -> Efeito 2: Potencialmente grave"
-        ]
-    },
-    {
-        "ID": 323225068,
-        "nome": "Pedro Silva",
-        "medicamentos_receitados": [
-            "Corticosteróides",
-            "Tiramina (Alimentos, Etc.)",
-            "Carbamazepina"
-        ],
-        "interacoes_detetadas": [
-            "Corticosteróides cruzado com Tiramina (Alimentos, Etc.) -> Efeito 3: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal",
-            "Corticosteróides cruzado com Carbamazepina -> Efeito 4: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Tiramina (Alimentos, Etc.) cruzado com Carbamazepina -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical"
-        ]
-    },
-    {
-        "ID": 191964243,
-        "nome": "Rui Jesus",
-        "medicamentos_receitados": [
-            "Analgésicos Narcóticos",
-            "Antibióticos (Largo Espectro)",
-            "Tiramina (Alimentos, Etc.)"
-        ],
-        "interacoes_detetadas": [
-            "Analgésicos Narcóticos cruzado com Antibióticos (Largo Espectro) -> Efeito 2: Potencialmente grave",
-            "Analgésicos Narcóticos cruzado com Tiramina (Alimentos, Etc.) -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Antibióticos (Largo Espectro) cruzado com Tiramina (Alimentos, Etc.) -> Efeito 2: Potencialmente grave"
-        ]
-    },
-    {
-        "ID": 884063771,
-        "nome": "Bruno Ferreira",
-        "medicamentos_receitados": [
-            "Tetraciclinas",
-            "Fenotiazinas (Clorpromazina)",
-            "Antibióticos (Largo Espectro)"
-        ],
-        "interacoes_detetadas": [
-            "Tetraciclinas cruzado com Fenotiazinas (Clorpromazina) -> Efeito 2: Potencialmente grave",
-            "Tetraciclinas cruzado com Antibióticos (Largo Espectro) -> Efeito 4: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Fenotiazinas (Clorpromazina) cruzado com Antibióticos (Largo Espectro) -> Efeito 4: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical"
-        ]
-    },
-    {
-        "ID": 279100419,
-        "nome": "João Ferreira",
-        "medicamentos_receitados": [
-            "Tetraciclinas",
-            "Sulfimpirazona",
-            "Tiramina (Alimentos, Etc.)"
-        ],
-        "interacoes_detetadas": [
-            "Tetraciclinas cruzado com Sulfimpirazona -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Tetraciclinas cruzado com Tiramina (Alimentos, Etc.) -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Sulfimpirazona cruzado com Tiramina (Alimentos, Etc.) -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical"
-        ]
-    },
-    {
-        "ID": 857655668,
-        "nome": "Catarina Carvalho",
-        "medicamentos_receitados": [
-            "Anticoagulantes Orais",
-            "Bloqueadores adrenérgicos beta",
-            "Bloqueantes Neuromusculares"
-        ],
-        "interacoes_detetadas": [
-            "Anticoagulantes Orais cruzado com Bloqueadores adrenérgicos beta -> Efeito 5: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal",
-            "Anticoagulantes Orais cruzado com Bloqueantes Neuromusculares -> Efeito 2: Potencialmente grave",
-            "Bloqueadores adrenérgicos beta cruzado com Bloqueantes Neuromusculares -> Efeito 5: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal"
-        ]
-    },
-    {
-        "ID": 813994191,
-        "nome": "Joana Gomes",
-        "medicamentos_receitados": [
-            "Rifampicina",
-            "Colestiramina",
-            "Anfetaminas"
-        ],
-        "interacoes_detetadas": [
-            "Rifampicina cruzado com Colestiramina -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Rifampicina cruzado com Anfetaminas -> Efeito 4: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Colestiramina cruzado com Anfetaminas -> Efeito 5: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal"
-        ]
-    },
-    {
-        "ID": 202256914,
-        "nome": "João Marques",
-        "medicamentos_receitados": [
-            "Sulfonamidas",
-            "Isoniazida",
-            "Benzodiazepinas (Diazepam)"
-        ],
-        "interacoes_detetadas": [
-            "Sulfonamidas cruzado com Isoniazida -> Efeito 1: Sem significado clínico",
-            "Sulfonamidas cruzado com Benzodiazepinas (Diazepam) -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Isoniazida cruzado com Benzodiazepinas (Diazepam) -> Efeito 2: Potencialmente grave"
-        ]
-    },
-    {
-        "ID": 276291641,
-        "nome": "Diana Silva",
-        "medicamentos_receitados": [
-            "Rifampicina",
-            "Contraceptivos Orais",
-            "Dicloralfenazona"
-        ],
-        "interacoes_detetadas": [
-            "Rifampicina cruzado com Contraceptivos Orais -> Efeito 2: Potencialmente grave",
-            "Rifampicina cruzado com Dicloralfenazona -> Efeito 2: Potencialmente grave",
-            "Contraceptivos Orais cruzado com Dicloralfenazona -> Efeito 2: Potencialmente grave"
-        ]
-    },
-    {
-        "ID": 904057006,
-        "nome": "Diana Martins",
-        "medicamentos_receitados": [
-            "Analgésicos Narcóticos",
-            "Clonidina",
-            "Metotrexato"
-        ],
-        "interacoes_detetadas": [
-            "Analgésicos Narcóticos cruzado com Clonidina -> Efeito 1: Sem significado clínico",
-            "Analgésicos Narcóticos cruzado com Metotrexato -> Efeito 2: Potencialmente grave",
-            "Clonidina cruzado com Metotrexato -> Efeito 4: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical"
-        ]
-    },
-    {
-        "ID": 721601824,
-        "nome": "Hugo Ferreira",
-        "medicamentos_receitados": [
-            "Hidrato de Cloral",
-            "Anticoagulantes Orais",
-            "Ácido Ectacrínico"
-        ],
-        "interacoes_detetadas": [
-            "Hidrato de Cloral cruzado com Anticoagulantes Orais -> Efeito 3: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal",
-            "Hidrato de Cloral cruzado com Ácido Ectacrínico -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Anticoagulantes Orais cruzado com Ácido Ectacrínico -> Efeito 2: Potencialmente grave"
-        ]
-    },
-    {
-        "ID": 275545288,
-        "nome": "João Correia",
-        "medicamentos_receitados": [
-            "Clonidina",
-            "Furosemida",
-            "Haloperidol"
-        ],
-        "interacoes_detetadas": [
-            "Clonidina cruzado com Furosemida -> Efeito 3: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal",
-            "Clonidina cruzado com Haloperidol -> Efeito 1: Sem significado clínico",
-            "Furosemida cruzado com Haloperidol -> Efeito 3: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal"
-        ]
-    },
-    {
-        "ID": 936413925,
-        "nome": "Miguel Rodrigues",
-        "medicamentos_receitados": [
-            "Ácido Ectacrínico",
-            "Sulfonilinas (Clorpropamida)",
-            "Griseofulvina"
-        ],
-        "interacoes_detetadas": [
-            "Ácido Ectacrínico cruzado com Sulfonilinas (Clorpropamida) -> Efeito 3: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal",
-            "Ácido Ectacrínico cruzado com Griseofulvina -> Efeito 2: Potencialmente grave",
-            "Sulfonilinas (Clorpropamida) cruzado com Griseofulvina -> Efeito 3: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal"
-        ]
-    },
-    {
-        "ID": 783301965,
+        "id": 582828994,
         "nome": "Diana Jesus",
-        "medicamentos_receitados": [
-            "Anticolinérgicos",
-            "Contraceptivos Orais",
-            "Ácido Ectacrínico"
+        "medicamentos": [
+            "1. piridoxina",
+            "2. contraceptivos orais",
+            "3. ácido mefenâmico"
         ],
-        "interacoes_detetadas": [
-            "Anticolinérgicos cruzado com Contraceptivos Orais -> Efeito 2: Potencialmente grave",
-            "Anticolinérgicos cruzado com Ácido Ectacrínico -> Efeito 4: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Contraceptivos Orais cruzado com Ácido Ectacrínico -> Efeito 3: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal"
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
         ]
     },
     {
-        "ID": 823469292,
-        "nome": "Catarina Moreira",
-        "medicamentos_receitados": [
-            "Piridoxina",
-            "Biguanidas (Fenformina)",
-            "Indometacina"
+        "id": 798673420,
+        "nome": "Joana Marques",
+        "medicamentos": [
+            "1. ácido acetilsalicílico",
+            "2. carbamazepina",
+            "3. corticosteróides"
         ],
-        "interacoes_detetadas": [
-            "Piridoxina cruzado com Biguanidas (Fenformina) -> Efeito 4: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Piridoxina cruzado com Indometacina -> Efeito 2: Potencialmente grave",
-            "Biguanidas (Fenformina) cruzado com Indometacina -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical"
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
         ]
     },
     {
-        "ID": 605593767,
-        "nome": "Carlos Pinto",
-        "medicamentos_receitados": [
-            "Tiramina (Alimentos, Etc.)",
-            "Metotrexato",
-            "Fenotiazinas (Clorpromazina)"
+        "id": 824781215,
+        "nome": "Beatriz Fernandes",
+        "medicamentos": [
+            "1. barbitúricos",
+            "2. glutetimida",
+            "3. naproxeno"
         ],
-        "interacoes_detetadas": [
-            "Tiramina (Alimentos, Etc.) cruzado com Metotrexato -> Efeito 2: Potencialmente grave",
-            "Tiramina (Alimentos, Etc.) cruzado com Fenotiazinas (Clorpromazina) -> Efeito 4: Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical",
-            "Metotrexato cruzado com Fenotiazinas (Clorpromazina) -> Efeito 6: Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical"
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 222225482,
+        "nome": "Maria Sousa",
+        "medicamentos": [
+            "1. carbamazepina",
+            "2. anticoagulantes orais",
+            "3. biguanidas (fenformina)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 483433760,
+        "nome": "Miguel Almeida",
+        "medicamentos": [
+            "1. meprobamato",
+            "2. piridoxina",
+            "3. cloranfenicol"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 997426059,
+        "nome": "Beatriz Gomes",
+        "medicamentos": [
+            "1. ácido ectacrínico",
+            "2. sulfimpirazona",
+            "3. esteróides anabólicos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 571656088,
+        "nome": "Leonor Almeida",
+        "medicamentos": [
+            "1. cefaloridina (ceporan)",
+            "2. haloperidol",
+            "3. imaos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 411238942,
+        "nome": "Joana Fernandes",
+        "medicamentos": [
+            "1. bloqueantes neuromusculares",
+            "2. clonidina",
+            "3. procainamida"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 842315516,
+        "nome": "João Jesus",
+        "medicamentos": [
+            "1. procainamida",
+            "2. tiroxina",
+            "3. bloqueantes neuromusculares"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 618800406,
+        "nome": "Nuno Sousa",
+        "medicamentos": [
+            "1. digoxina",
+            "2. esteróides anabólicos",
+            "3. fenitoína"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 288393994,
+        "nome": "Maria Gomes",
+        "medicamentos": [
+            "1. simpaticomiméticos (a. directa)",
+            "2. griseofulvina",
+            "3. sulfonilinas (clorpropamida)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 975625647,
+        "nome": "Nuno Martins",
+        "medicamentos": [
+            "1. sulfonilinas (clorpropamida)",
+            "2. ácido mefenâmico",
+            "3. clonidina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 286959771,
+        "nome": "Joana Moreira",
+        "medicamentos": [
+            "1. hidrato de cloral",
+            "2. levodopa",
+            "3. clonidina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 940189787,
+        "nome": "Diana Pereira",
+        "medicamentos": [
+            "1. anfetaminas",
+            "2. fenfluramina",
+            "3. ácido mefenâmico"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 766772264,
+        "nome": "Sofia Teixeira",
+        "medicamentos": [
+            "1. benzodiazepinas (diazepam)",
+            "2. analgésicos narcóticos",
+            "3. sulfonamidas"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 729083235,
+        "nome": "Hugo Almeida",
+        "medicamentos": [
+            "1. sulfonamidas",
+            "2. corticosteróides",
+            "3. fenitoína"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 406497824,
+        "nome": "Marta Martins",
+        "medicamentos": [
+            "1. antidepressivos tricíclicos",
+            "2. cefaloridina (ceporan)",
+            "3. barbitúricos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 953034756,
+        "nome": "Bruno Jesus",
+        "medicamentos": [
+            "1. bloqueantes neuromusculares",
+            "2. furosemida",
+            "3. clofibrato"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 585034677,
+        "nome": "Diogo Martins",
+        "medicamentos": [
+            "1. metronidazol",
+            "2. sulfimpirazona",
+            "3. tiroxina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 485145382,
+        "nome": "Catarina Ferreira",
+        "medicamentos": [
+            "1. levodopa",
+            "2. anfetaminas",
+            "3. haloperidol"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 429148016,
+        "nome": "Diana Santos",
+        "medicamentos": [
+            "1. cloranfenicol",
+            "2. clonidina",
+            "3. antidepressivos tricíclicos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 446901421,
+        "nome": "Carlos Marques",
+        "medicamentos": [
+            "1. analgésicos narcóticos",
+            "2. insulinas",
+            "3. metotrexato"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 630495184,
+        "nome": "Diogo Jesus",
+        "medicamentos": [
+            "1. simpaticomiméticos (a. indirecta)",
+            "2. indometacina",
+            "3. tetraciclinas"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 622932415,
+        "nome": "Ana Martins",
+        "medicamentos": [
+            "1. anticolinérgicos",
+            "2. dicloralfenazona",
+            "3. metronidazol"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 768828219,
+        "nome": "Bruno Marques",
+        "medicamentos": [
+            "1. digoxina",
+            "2. contraceptivos orais",
+            "3. rifampicina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 294625307,
+        "nome": "Miguel Moreira",
+        "medicamentos": [
+            "1. levodopa",
+            "2. simpaticomiméticos (a. indirecta)",
+            "3. álcool (bebida)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 210076532,
+        "nome": "Bruno Teixeira",
+        "medicamentos": [
+            "1. ácido ectacrínico",
+            "2. cloranfenicol",
+            "3. levodopa"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 196082135,
+        "nome": "Carlos Costa",
+        "medicamentos": [
+            "1. digoxina",
+            "2. simpaticomiméticos (a. directa)",
+            "3. isoniazida"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 700751472,
+        "nome": "Rui Ferreira",
+        "medicamentos": [
+            "1. naproxeno",
+            "2. ácido acetilsalicílico",
+            "3. dicloralfenazona"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 307436818,
+        "nome": "Inês Teixeira",
+        "medicamentos": [
+            "1. clofibrato",
+            "2. isoniazida",
+            "3. digoxina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 865829729,
+        "nome": "Joana Gomes",
+        "medicamentos": [
+            "1. corticosteróides",
+            "2. sulfonilinas (clorpropamida)",
+            "3. griseofulvina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 127141325,
+        "nome": "Nuno Ribeiro",
+        "medicamentos": [
+            "1. anti-histamínicos",
+            "2. fenotiazinas (clorpromazina)",
+            "3. digoxina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 248118708,
+        "nome": "Joana Gomes",
+        "medicamentos": [
+            "1. ácido ectacrínico",
+            "2. cloranfenicol",
+            "3. álcool (bebida)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 415165168,
+        "nome": "Marta Jesus",
+        "medicamentos": [
+            "1. tetraciclinas",
+            "2. rifampicina",
+            "3. sulfimpirazona"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 770822814,
+        "nome": "Pedro Ribeiro",
+        "medicamentos": [
+            "1. cloranfenicol",
+            "2. tetraciclinas",
+            "3. insulinas"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 282808843,
+        "nome": "Marta Costa",
+        "medicamentos": [
+            "1. metotrexato",
+            "2. ácido ectacrínico",
+            "3. barbitúricos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 624528403,
+        "nome": "Inês Teixeira",
+        "medicamentos": [
+            "1. anti-histamínicos",
+            "2. biguanidas (fenformina)",
+            "3. simpaticomiméticos (a. directa)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 444635232,
+        "nome": "Diana Gomes",
+        "medicamentos": [
+            "1. hidrato de cloral",
+            "2. contraceptivos orais",
+            "3. haloperidol"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 940677990,
+        "nome": "Diogo Silva",
+        "medicamentos": [
+            "1. tiazidas",
+            "2. piridoxina",
+            "3. indometacina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 270856006,
+        "nome": "Diana Pereira",
+        "medicamentos": [
+            "1. fenitoína",
+            "2. anticoagulantes orais",
+            "3. procainamida"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 977340617,
+        "nome": "Ana Ferreira",
+        "medicamentos": [
+            "1. levodopa",
+            "2. barbitúricos",
+            "3. meprobamato"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 103824725,
+        "nome": "Rui Marques",
+        "medicamentos": [
+            "1. anticoagulantes orais",
+            "2. haloperidol",
+            "3. piridoxina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 512517048,
+        "nome": "Pedro Carvalho",
+        "medicamentos": [
+            "1. corticosteróides",
+            "2. procainamida",
+            "3. ácido ectacrínico"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 724130110,
+        "nome": "Rui Pinto",
+        "medicamentos": [
+            "1. imaos",
+            "2. tetraciclinas",
+            "3. esteróides anabólicos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 683117116,
+        "nome": "Tiago Teixeira",
+        "medicamentos": [
+            "1. ácido ectacrínico",
+            "2. tiazidas",
+            "3. biguanidas (fenformina)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 739407177,
+        "nome": "Miguel Gomes",
+        "medicamentos": [
+            "1. metildopa",
+            "2. imaos",
+            "3. meprobamato"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 406449362,
+        "nome": "Sofia Teixeira",
+        "medicamentos": [
+            "1. antidepressivos tricíclicos",
+            "2. isoniazida",
+            "3. indometacina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 401836991,
+        "nome": "Rui Ferreira",
+        "medicamentos": [
+            "1. naproxeno",
+            "2. levodopa",
+            "3. cloranfenicol"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 241624315,
+        "nome": "Rui Martins",
+        "medicamentos": [
+            "1. colestiramina",
+            "2. digoxina",
+            "3. antibióticos (largo espectro)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 214005158,
+        "nome": "João Fernandes",
+        "medicamentos": [
+            "1. contraceptivos orais",
+            "2. ácido ectacrínico",
+            "3. clonidina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 973964164,
+        "nome": "Rui Rodrigues",
+        "medicamentos": [
+            "1. anti-histamínicos",
+            "2. haloperidol",
+            "3. tiramina (alimentos, etc.)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 702824360,
+        "nome": "Ana Pinto",
+        "medicamentos": [
+            "1. carbamazepina",
+            "2. barbitúricos",
+            "3. corticosteróides"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 201713037,
+        "nome": "Ana Almeida",
+        "medicamentos": [
+            "1. metildopa",
+            "2. simpaticomiméticos (a. indirecta)",
+            "3. griseofulvina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 864797595,
+        "nome": "Ana Sousa",
+        "medicamentos": [
+            "1. tiroxina",
+            "2. tiramina (alimentos, etc.)",
+            "3. analgésicos narcóticos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 343091159,
+        "nome": "Catarina Jesus",
+        "medicamentos": [
+            "1. indometacina",
+            "2. griseofulvina",
+            "3. metildopa"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 118016824,
+        "nome": "Ana Almeida",
+        "medicamentos": [
+            "1. metotrexato",
+            "2. álcool (bebida)",
+            "3. dicloralfenazona"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 848723648,
+        "nome": "Hugo Ribeiro",
+        "medicamentos": [
+            "1. fenilbutazona",
+            "2. indometacina",
+            "3. metotrexato"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 123402965,
+        "nome": "Pedro Costa",
+        "medicamentos": [
+            "1. sulfonilinas (clorpropamida)",
+            "2. antidepressivos tricíclicos",
+            "3. benzodiazepinas (diazepam)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 424902112,
+        "nome": "Diogo Correia",
+        "medicamentos": [
+            "1. anticoagulantes orais",
+            "2. procainamida",
+            "3. álcool (bebida)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 541993929,
+        "nome": "Ana Santos",
+        "medicamentos": [
+            "1. griseofulvina",
+            "2. ácido ectacrínico",
+            "3. hidrato de cloral"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 292076207,
+        "nome": "Diogo Costa",
+        "medicamentos": [
+            "1. procainamida",
+            "2. sulfonilinas (clorpropamida)",
+            "3. ácido acetilsalicílico"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 224542744,
+        "nome": "Sofia Marques",
+        "medicamentos": [
+            "1. antibióticos (largo espectro)",
+            "2. carbamazepina",
+            "3. fenitoína"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 686590911,
+        "nome": "Joana Correia",
+        "medicamentos": [
+            "1. ácido ectacrínico",
+            "2. ácido mefenâmico",
+            "3. tiazidas"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 520521973,
+        "nome": "Pedro Ribeiro",
+        "medicamentos": [
+            "1. griseofulvina",
+            "2. anfetaminas",
+            "3. anticolinérgicos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 700592642,
+        "nome": "Beatriz Rodrigues",
+        "medicamentos": [
+            "1. naproxeno",
+            "2. haloperidol",
+            "3. bloqueantes neuromusculares"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 490193622,
+        "nome": "Diana Almeida",
+        "medicamentos": [
+            "1. procainamida",
+            "2. bloqueantes neuromusculares",
+            "3. guanetidina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 712430116,
+        "nome": "Joana Fernandes",
+        "medicamentos": [
+            "1. dicloralfenazona",
+            "2. procainamida",
+            "3. furosemida"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 960041382,
+        "nome": "Joana Rodrigues",
+        "medicamentos": [
+            "1. corticosteróides",
+            "2. antibióticos (largo espectro)",
+            "3. anticolinérgicos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 619831692,
+        "nome": "Bruno Silva",
+        "medicamentos": [
+            "1. anticoagulantes orais",
+            "2. hidrato de cloral",
+            "3. bloqueantes neuromusculares"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 713107768,
+        "nome": "Bruno Carvalho",
+        "medicamentos": [
+            "1. indometacina",
+            "2. colestiramina",
+            "3. sulfonilinas (clorpropamida)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 624389316,
+        "nome": "Bruno Ferreira",
+        "medicamentos": [
+            "1. fenotiazinas (clorpromazina)",
+            "2. isoniazida",
+            "3. bloqueantes neuromusculares"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 235164578,
+        "nome": "Hugo Pinto",
+        "medicamentos": [
+            "1. antibióticos (largo espectro)",
+            "2. cloranfenicol",
+            "3. antiácidos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 764500414,
+        "nome": "Rui Pinto",
+        "medicamentos": [
+            "1. procainamida",
+            "2. metotrexato",
+            "3. tetraciclinas"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 224401935,
+        "nome": "Inês Correia",
+        "medicamentos": [
+            "1. levodopa",
+            "2. antidepressivos tricíclicos",
+            "3. guanetidina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 567686726,
+        "nome": "Rui Ferreira",
+        "medicamentos": [
+            "1. anticolinérgicos",
+            "2. benzodiazepinas (diazepam)",
+            "3. cloranfenicol"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 403088756,
+        "nome": "Carlos Rodrigues",
+        "medicamentos": [
+            "1. metronidazol",
+            "2. indometacina",
+            "3. naproxeno"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 180833523,
+        "nome": "Leonor Oliveira",
+        "medicamentos": [
+            "1. colestiramina",
+            "2. rifampicina",
+            "3. fenilbutazona"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 328737743,
+        "nome": "Diana Moreira",
+        "medicamentos": [
+            "1. fenilbutazona",
+            "2. metronidazol",
+            "3. bloqueantes neuromusculares"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 883060479,
+        "nome": "Joana Marques",
+        "medicamentos": [
+            "1. isoniazida",
+            "2. indometacina",
+            "3. clonidina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 711861996,
+        "nome": "Sofia Gomes",
+        "medicamentos": [
+            "1. bloqueadores adrenérgicos beta",
+            "2. simpaticomiméticos (a. directa)",
+            "3. imaos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 980420987,
+        "nome": "Maria Pinto",
+        "medicamentos": [
+            "1. benzodiazepinas (diazepam)",
+            "2. hidrato de cloral",
+            "3. ácido ectacrínico"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 430104553,
+        "nome": "Tiago Fernandes",
+        "medicamentos": [
+            "1. clonidina",
+            "2. metotrexato",
+            "3. ácido mefenâmico"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 257955947,
+        "nome": "Tiago Santos",
+        "medicamentos": [
+            "1. clofibrato",
+            "2. rifampicina",
+            "3. naproxeno"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Sem significado clínico]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 809867572,
+        "nome": "Tiago Silva",
+        "medicamentos": [
+            "1. ácido mefenâmico",
+            "2. fenitoína",
+            "3. colestiramina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 385420606,
+        "nome": "Rui Ribeiro",
+        "medicamentos": [
+            "1. ácido ectacrínico",
+            "2. anfetaminas",
+            "3. antiácidos"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 481017820,
+        "nome": "Rui Moreira",
+        "medicamentos": [
+            "1. fenilbutazona",
+            "2. anfetaminas",
+            "3. carbamazepina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Potencialmente grave]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 577363465,
+        "nome": "Tiago Teixeira",
+        "medicamentos": [
+            "1. analgésicos narcóticos",
+            "2. anfetaminas",
+            "3. guanetidina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 815833844,
+        "nome": "Ana Teixeira",
+        "medicamentos": [
+            "1. fenilbutazona",
+            "2. antiácidos",
+            "3. simpaticomiméticos (a. indirecta)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 526524809,
+        "nome": "Bruno Martins",
+        "medicamentos": [
+            "1. simpaticomiméticos (a. indirecta)",
+            "2. ácido acetilsalicílico",
+            "3. metildopa"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 504991237,
+        "nome": "Nuno Martins",
+        "medicamentos": [
+            "1. barbitúricos",
+            "2. indometacina",
+            "3. tiramina (alimentos, etc.)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 169639093,
+        "nome": "Hugo Teixeira",
+        "medicamentos": [
+            "1. guanetidina",
+            "2. furosemida",
+            "3. metronidazol"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 810145990,
+        "nome": "Nuno Ribeiro",
+        "medicamentos": [
+            "1. tetraciclinas",
+            "2. corticosteróides",
+            "3. fenfluramina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potencialmente grave]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
+        ]
+    },
+    {
+        "id": 942887393,
+        "nome": "Miguel Carvalho",
+        "medicamentos": [
+            "1. clofibrato",
+            "2. cefaloridina (ceporan)",
+            "3. fenfluramina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 101986751,
+        "nome": "Ana Ferreira",
+        "medicamentos": [
+            "1. haloperidol",
+            "2. guanetidina",
+            "3. rifampicina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 219384534,
+        "nome": "Inês Silva",
+        "medicamentos": [
+            "1. anticoagulantes orais",
+            "2. dicloralfenazona",
+            "3. fenitoína"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 371874070,
+        "nome": "Diogo Jesus",
+        "medicamentos": [
+            "1. cloranfenicol",
+            "2. naproxeno",
+            "3. insulinas"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 2+3: [Sem significado clínico]"
+        ]
+    },
+    {
+        "id": 541901014,
+        "nome": "Diana Teixeira",
+        "medicamentos": [
+            "1. antiácidos",
+            "2. ácido acetilsalicílico",
+            "3. sulfonilinas (clorpropamida)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 969185448,
+        "nome": "Tiago Sousa",
+        "medicamentos": [
+            "1. bloqueadores adrenérgicos beta",
+            "2. anti-histamínicos",
+            "3. simpaticomiméticos (a. indirecta)"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]"
+        ]
+    },
+    {
+        "id": 537645055,
+        "nome": "Nuno Teixeira",
+        "medicamentos": [
+            "1. fenfluramina",
+            "2. rifampicina",
+            "3. guanetidina"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]",
+            "Efeito de 1+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Potencialmente grave]"
+        ]
+    },
+    {
+        "id": 200352903,
+        "nome": "Rui Correia",
+        "medicamentos": [
+            "1. barbitúricos",
+            "2. anti-histamínicos",
+            "3. procainamida"
+        ],
+        "interacoes": [
+            "Efeito de 1+2: [Sem significado clínico]",
+            "Efeito de 1+3: [Potenciador do efeito terapêutico/tóxico dos medicamentos da coluna vertical]",
+            "Efeito de 2+3: [Diminuidor do efeito terapêutico/tóxico dos medicamentos da coluna horizontal]"
         ]
     }
 ]
